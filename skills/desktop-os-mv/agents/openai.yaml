@@ -1,0 +1,4 @@
+interface:
+  display_name: "desktop-os-mv (Living Desktop-OS & Kinetic Typography MV)"
+  short_description: "Zero-dep Canvas 2D desktop-OS, kinetic-typography & pixel-mascot MV generator"
+  default_prompt: "Use $desktop-os-mv to create a desktop-OS & kinetic-typography animated MV from my song audio, reference video, lyrics, or creative brief."

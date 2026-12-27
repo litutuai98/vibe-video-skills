@@ -1,0 +1,4 @@
+interface:
+  display_name: "storybook-chibi-mv (Storybook Sticker Chibi MV)"
+  short_description: "Zero-dep Canvas 2D picture-book sticker chibi MV generator"
+  default_prompt: "Use $storybook-chibi-mv to create a picture-book sticker chibi animated MV from my song audio, reference video, lyrics, or creative brief."

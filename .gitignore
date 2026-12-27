@@ -1,0 +1,43 @@
+# Dependencies (never vendor LGPL/MIT packages into the repo)
+node_modules/
+package-lock.json
+
+# Render intermediates & local caches
+.chrome_profile/
+frames/
+preview_frames/
+out/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Local third-party reference videos & commercial audio tracks
+# (kept local to avoid bloating the skill repo and redistributing unverified copyrighted media)
+assets/third_party_refs/*.mp4
+assets/third_party_refs/*.mov
+assets/third_party_refs/*.mkv
+assets/third_party_refs/*.webm
+assets/audio/*.mp3
+assets/audio/*.m4a
+assets/audio/*.wav
+assets/audio/*.flac
+assets/audio/*.aac
+assets/audio/*.ogg
+
+# Local exports may embed commercial recordings. Keep only reviewed silent examples.
+assets/examples/*.mp4
+!assets/examples/05_xiaozhen_guniang__single-line-mv.mp4
+!assets/examples/05_xiaozhen_guniang__paper-type-mv.mp4
+!assets/examples/05_xiaozhen_guniang__pixel-journey-mv.mp4
+!assets/examples/05_xiaozhen_guniang__ink-scroll-mv.mp4
+!assets/examples/05_xiaozhen_guniang__four-styles.mp4
+projects/**/*.mp4
+projects/**/exports/
+
+# Machine-local render logs and diagnostics containing absolute file paths
+projects/**/*.log
+projects/**/qa/log.txt
+projects/**/qa/metrics.json
+projects/**/analysis/metrics.json
+projects/07_cuihua__desktop-os-mv/analysis/check.json

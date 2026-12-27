@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>clawd-watercolor-mv Studio</title>
+<style>
+  html, body { margin: 0; background: #1b1820; color: #eee; font: 13px system-ui, sans-serif; overflow: hidden; }
+  #out { display: block; width: 1920px; height: 1080px; background: #F3EBDC; }
+  .p5Canvas { display: none !important; }
+  .bar { display: none; }
+</style>
+<script src="node_modules/p5/lib/p5.min.js"></script>
+<script src="node_modules/p5.brush/dist/p5.brush.js"></script>
+</head>
+<body>
+<canvas id="out" width="1920" height="1080"></canvas>
+<div class="bar"><input id="scrub" type="range" min="0" max="9" step="0.0417" value="0"><span id="tt">loading…</span></div>
+<!-- Core ClaudeAnimationBase + painted-animation engine -->
+<script src="src/config.js"></script>
+<script src="src/core.js"></script>
+<script src="src/clawd.js"></script>
+<script src="src/timeline.js"></script>
+<!-- Environment interaction, reflections, comic bubbles & diegetic transitions -->
+<script src="src/story_fx.js"></script>
+<!-- Upgraded Climax FX & Stylized Bilingual Subtitle Engine -->
+<script src="src/climax_fx.js"></script>
+<script src="src/bilingual_karaoke.js"></script>
+<!-- Reference model sheets (?loop=emotions or ?loop=views) -->
+<script src="src/sheets.js"></script>
+<!-- Shared asset bible & verified lyrics (Phase 2 Showrunner) -->
+<script src="src/shared_world.js"></script>
+<script src="src/lyrics.js"></script>
+<!-- Modular parallel scene units (Phase 3 Act Animators; timeline.js auto-sorts shots) -->
+<script src="src/scenes/act1.js"></script>
+<script src="src/scenes/act2.js"></script>
+<script src="src/scenes/act3.js"></script>
+<script src="src/scenes/act4.js"></script>
+<script>
+  const q = new URLSearchParams(location.search).get('loop');
+  if (q && LOOPS[q]) window.LOOP = LOOPS[q];
+</script>
+</body>
+</html>

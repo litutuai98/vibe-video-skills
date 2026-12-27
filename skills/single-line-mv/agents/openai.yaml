@@ -1,0 +1,4 @@
+interface:
+  display_name: "一笔成画 · Single Line"
+  short_description: "让同一根线沿弧长连续生长，串起物件和意象，制作极简线描 MV"
+  default_prompt: "$single-line-mv 用一根墨线串起杯口、山脊和睡猫，笔尖沿线走，最后一秒停住，只留一句短题。"

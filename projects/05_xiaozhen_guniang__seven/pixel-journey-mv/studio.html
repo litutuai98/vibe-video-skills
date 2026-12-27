@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MV · Studio</title>
+<style>
+body{margin:0;background:#171821;color:#eee;font:14px system-ui;display:grid;place-items:center;min-height:100vh}
+main{width:min(100vw,1280px)}canvas,input{display:block;width:100%}label{display:flex;align-items:center;gap:1em;padding:16px}button{color:inherit;background:#30313d;border:0;padding:8px;min-width:64px}
+</style>
+<main>
+<canvas id="stage" width="1280" height="720"></canvas>
+<label><button id="toggle">播放</button><input id="seek" type="range" step="0.001" min="0" value="0"><output id="clock"></output></label>
+</main>
+<script src="src/timeline.js"></script>
+<script src="src/score.js"></script>
+<script src="src/art.js"></script>
+<script>
+(async () => {
+  const seek=document.querySelector('#seek'), button=document.querySelector('#toggle');
+  const duration=PROJECT.duration;
+  let frame, origin;
+  function show(t){
+    renderFrame(t);
+    seek.value=t;
+    document.querySelector('#clock').value=t.toFixed(2)+'s';
+  }
+  function stop(){
+    cancelAnimationFrame(frame);
+    frame=null;
+    button.textContent='播放';
+  }
+  function tick(now){
+    const t=Math.min(duration,Math.max(0,(now-origin)/1000));
+    show(t);
+    if(t<duration) frame=requestAnimationFrame(tick);
+    else stop();
+  }
+  seek.max=duration;
+  seek.oninput=()=>{ stop(); show(+seek.value); };
+  button.onclick=()=>{
+    if(frame) return stop();
+    origin=performance.now()-1000*(+seek.value>=duration?0:+seek.value);
+    button.textContent='暂停';
+    frame=requestAnimationFrame(tick);
+  };
+  await document.fonts.ready;
+  show(0);
+  window.__STUDIO_READY__=true;
+})().catch(e=>{ window.__STUDIO_ERROR__=String(e.stack||e); console.error(e); });
+</script>
+</html>

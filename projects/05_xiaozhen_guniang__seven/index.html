@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小镇姑娘 · 七种画风</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#171a1b;--text:#f6f1e6;--sub:#abaeac;--amber:#ffbc78;--rule:#383c3d}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,"PingFang SC",sans-serif}
+main{width:min(94vw,1540px,calc(177.778svh - 106px));min-width:min(94vw,932px);margin:clamp(14px,3vh,44px) auto}
+header,footer,.head,.row,.links,.marks,nav button{display:flex;align-items:center;gap:14px}
+header,.row,footer{justify-content:space-between}
+header{border-bottom:1px solid var(--rule);padding:0 0 15px;margin:0 0 18px}
+#n{font:24px 'DIN Alternate',sans-serif;color:var(--amber);border:1px solid #926d4a;border-radius:3px;padding:3px 10px}
+h1{font:700 34px/1.25 'Songti SC',serif;margin:0;letter-spacing:.12em}
+span,footer{color:var(--sub);font-size:13px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) clamp(222px,20%,294px);gap:22px}
+video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#101214;border-radius:5px}
+button,a{font:inherit;cursor:pointer;color:inherit;text-decoration:none;transition:.14s}
+button{border:0;padding:0;background:none;text-align:left}
+button:hover,a:hover{color:var(--amber)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+nav{display:grid;grid-template-rows:repeat(7,1fr);gap:6px;min-width:0}
+nav button{border:1px solid transparent;border-radius:6px;padding:5px;gap:10px;min-width:0}
+nav img{width:44%;aspect-ratio:16/9;object-fit:cover;border-radius:3px}
+button[aria-pressed=true]{color:var(--amber);border-color:#ad8159;background:#362d24}
+nav button:hover{background:#2c3031}
+nav small,.marks b{font:14px/1.4 'DIN Alternate',monospace;color:var(--sub);letter-spacing:.05em}
+nav small{display:block}
+nav div{font-weight:500;font-size:clamp(13px,1.12vw,18px)}
+#all{padding:7px 15px;border-radius:5px;border:1px solid var(--rule);font-size:14px}
+#all[aria-pressed=true]{border-color:var(--amber)}
+.row{margin-top:14px;flex-wrap:wrap}
+#title{font-size:18px;font-weight:600}
+#spec{padding-left:12px}
+.links{font-size:14px;color:var(--amber)}
+.marks{gap:0;justify-content:space-between;border-top:1px solid var(--rule);margin-top:15px;padding:12px 0}
+.marks button{font-size:14px}
+.marks b{color:var(--amber);margin-right:6px}
+footer{padding:12px 0;border-top:1px solid var(--rule)}
+#error{color:var(--amber)}
+@media(max-width:940px){
+.grid{grid-template-columns:1fr;gap:12px}
+nav{grid-template-columns:repeat(4,1fr);grid-template-rows:auto;gap:4px}
+nav button{display:block;padding:4px}
+nav img{width:100%}
+nav small{display:inline;margin-right:5px;font-size:11px}
+nav div{font-size:13px}
+.marks{display:grid;grid-template-columns:repeat(4,auto);gap:6px}
+.marks button,.marks b,footer,.links{font-size:12px}
+h1{font-size:25px}.head span,#n,footer span:last-child{display:none}footer{flex-wrap:wrap}
+#spec{display:block;padding:0;font-size:12px}#title{font-size:15px}
+.links{gap:10px}.row{gap:5px}
+}
+@media(max-width:480px){nav small{display:none}.marks b{display:block}.row{align-items:start}nav div{font-size:12px}}
+</style>
+<main>
+<header><div class="head"><div id="n">05</div><h1>小镇姑娘</h1><span>七种画风　/　31.084 秒</span></div><button id="all">七屏对照　0</button></header>
+<section class="grid">
+<div>
+<video controls playsinline preload="auto" aria-label="小镇姑娘音乐视频"></video>
+<div id="error" role="alert"></div>
+<div class="row"><div><strong id="title"></strong><span id="spec"></span></div>
+<div class="links"><a id="master" target="_blank">打开 MP4 ↗</a><a id="board" target="_blank">分镜 ↗</a><a id="sheet" target="_blank">画面一览 ↗</a></div></div>
+<div class="marks" aria-label="定位片段"></div>
+</div>
+<nav aria-label="切换画风"></nav>
+</section>
+<footer><span>按 1–7 切换画风，按 0 查看七屏对照。切换时保留播放位置。</span><a href="review/05_xiaozhen_guniang.srt" download>下载逐句字幕 ↓</a></footer>
+</main>
+<script src="review/tracks.js"></script>
+<script>
+const $=s=>document.querySelector(s), v=$('video'), nav=$('nav')
+const titles=['七屏对照','借你一阵风','纸鹤留在她那儿','最近打开','伞下还有一个位置','负片里的春天','灯过石桥','一副耳机的距离']
+let active=-1, loading=false, position=0, resume=false
+function choose(i){
+  if(i===active)return
+  if(active>=0&&!loading){position=v.ended?0:v.currentTime;resume=!v.paused&&!v.ended}
+  const track=tracks[i-1]
+  active=i;loading=true
+  ;[$('#all'),...nav.children].forEach((el,n)=>el.setAttribute('aria-pressed',i===n))
+  $('#title').textContent=titles[i]
+  $('#spec').textContent=i?track.resolution+'　'+track.fps+' fps':'2560×856　24 fps'
+  $('#board').hidden=!i
+  if(i)$('#board').href=track.skill+'/STORYBOARD.md'
+  $('#sheet').href=i?'review/'+track.base+'-sheet.jpg':'review/overview.jpg'
+  $('#error').textContent=''
+  v.onloadedmetadata=()=>{
+    v.currentTime=Math.min(v.duration,position)
+    loading=false
+    if(resume)v.play().catch(()=>{})
+  }
+  v.onerror=()=>{$('#error').textContent='无法打开视频，请检查文件是否与审片页保留了原有的相对路径。'}
+  v.src=$('#master').href=i?'exports/'+track.base+'.mp4':'compare.mp4'
+}
+tracks.forEach(({base,title},idx)=>{
+  let button=document.createElement('button')
+  button.innerHTML='<img alt="" src="review/'+base+'.jpg"><div><small>0'+(idx+1)+'</small>'+title+'</div>'
+  button.onclick=()=>choose(idx+1)
+  nav.append(button)
+})
+$('#all').onclick=()=>choose(0)
+for(const [t,name] of [[0,'开场'],[4.21,'站台'],[8.84,'车窗'],[12.29,'白烟'],[15.03,'近况'],[18.38,'星光'],[24.92,'离开'],[27.42,'尾声']]){
+  const b=document.createElement('button')
+  b.innerHTML='<b>00:'+String(Math.floor(t)).padStart(2,'0')+'</b>'+name
+  b.onclick=()=>{position=t;if(!loading)v.currentTime=t}
+  $('.marks').append(b)
+}
+document.addEventListener('keydown',e=>{
+  if(!e.metaKey&&!e.ctrlKey&&!e.altKey&&/^[0-7]$/.test(e.key))choose(Number(e.key))
+})
+choose(1)
+</script>
+</html>

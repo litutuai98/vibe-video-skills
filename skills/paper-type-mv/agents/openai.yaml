@@ -1,0 +1,4 @@
+interface:
+  display_name: "纸字拼贴 · Paper Type"
+  short_description: "用撕纸大字、票根与会动的照片制作回忆拼贴和关键词歌词 MV"
+  default_prompt: "$paper-type-mv 把三次搬家做成纸字 MV，每页只留两个大字，上一页的车窗变成下一页亮灯的窗。"

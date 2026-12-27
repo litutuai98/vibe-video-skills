@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>storybook-chibi-mv Studio</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1280px; height: 720px; overflow: hidden; background: #1a1a22; }
+  canvas { display: block; width: 1280px; height: 720px; }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1280" height="720"></canvas>
+<!-- Core zero-dependency Canvas 2D cut-paper engine -->
+<script src="./src/characters.js"></script>
+<script src="./src/motion_fx.js"></script>
+<script src="./src/bilingual_climax.js"></script>
+<script src="./src/timeline.js"></script>
+<!-- Shared asset bible & verified lyrics (Phase 2 Showrunner) -->
+<script src="./src/shared_world.js"></script>
+<script src="./src/book.js"></script>
+<script src="./src/lyrics.js"></script>
+<!-- Modular parallel scene units (Phase 3 Act Animators; timeline.js auto-sorts shots) -->
+<script src="./src/scenes/act1.js"></script>
+<script src="./src/scenes/act2.js"></script>
+<script src="./src/scenes/act3.js"></script>
+<script src="./src/scenes/act4.js"></script>
+<script>
+  window.__STUDIO_READY__ = true;
+  if (typeof window.renderFrame === 'function') window.renderFrame(3.8);
+</script>
+</body>
+</html>

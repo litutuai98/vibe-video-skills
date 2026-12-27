@@ -1,0 +1,4 @@
+interface:
+  display_name: "水墨长卷 · Ink Scroll"
+  short_description: "用分层山水、飞白、行舟和竖排题款制作国风水墨长卷动画 MV"
+  default_prompt: "$ink-scroll-mv 用长卷讲一场渡江，前段只见雁阵，中段船桨入水，尾声靠岸后才出现落款。"

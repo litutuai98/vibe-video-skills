@@ -1,0 +1,4 @@
+interface:
+  display_name: "clawd-watercolor-mv (Watercolor Mascot MV)"
+  short_description: "Hand-painted p5.brush watercolor cartoon & lyric MV generator"
+  default_prompt: "Use $clawd-watercolor-mv to create a hand-painted watercolor animated MV from my song audio, lyrics, or creative brief."

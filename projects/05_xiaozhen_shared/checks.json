@@ -1,0 +1,57 @@
+[
+  {
+    "name": "05_xiaozhen_guniang__single-line-mv.mp4",
+    "frames": 746,
+    "video": 31.083333,
+    "audio": 31.083991,
+    "audio_correlation": [
+      0.99932,
+      0.99962,
+      0.99913
+    ]
+  },
+  {
+    "name": "05_xiaozhen_guniang__ink-scroll-mv.mp4",
+    "frames": 746,
+    "video": 31.083333,
+    "audio": 31.083991,
+    "audio_correlation": [
+      0.99932,
+      0.99962,
+      0.99913
+    ]
+  },
+  {
+    "name": "05_xiaozhen_guniang__paper-type-mv.mp4",
+    "frames": 746,
+    "video": 31.083333,
+    "audio": 31.083991,
+    "audio_correlation": [
+      0.99932,
+      0.99962,
+      0.99913
+    ]
+  },
+  {
+    "name": "05_xiaozhen_guniang__pixel-journey-mv.mp4",
+    "frames": 746,
+    "video": 31.083333,
+    "audio": 31.083991,
+    "audio_correlation": [
+      0.99932,
+      0.99962,
+      0.99913
+    ]
+  },
+  {
+    "name": "05_xiaozhen_guniang__four-styles.mp4",
+    "frames": 746,
+    "video": 31.083333,
+    "audio": 31.083991,
+    "audio_correlation": [
+      0.99932,
+      0.99962,
+      0.99913
+    ]
+  }
+]

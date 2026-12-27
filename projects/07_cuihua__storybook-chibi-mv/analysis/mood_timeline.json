@@ -1,0 +1,1357 @@
+{
+  "mode": "audio_plus_lyrics",
+  "duration_sec": 59.88,
+  "acoustic_metrics": {
+    "duration_sec": 59.88,
+    "estimated_bpm": 60.0,
+    "climax_peak_sec": 36.0,
+    "timeline_bins": [
+      {
+        "start": 0.0,
+        "end": 0.5,
+        "rms": 0.07531,
+        "spectral_centroid_hz": 2584.2,
+        "arousal": 0.0,
+        "valence": 0.575
+      },
+      {
+        "start": 0.5,
+        "end": 1.0,
+        "rms": 0.20887,
+        "spectral_centroid_hz": 2660.6,
+        "arousal": 0.331,
+        "valence": 0.616
+      },
+      {
+        "start": 1.0,
+        "end": 1.5,
+        "rms": 0.25843,
+        "spectral_centroid_hz": 2249.2,
+        "arousal": 0.509,
+        "valence": 0.498
+      },
+      {
+        "start": 1.5,
+        "end": 2.0,
+        "rms": 0.2047,
+        "spectral_centroid_hz": 2775.5,
+        "arousal": 0.316,
+        "valence": 0.6
+      },
+      {
+        "start": 2.0,
+        "end": 2.5,
+        "rms": 0.17631,
+        "spectral_centroid_hz": 2583.1,
+        "arousal": 0.215,
+        "valence": 0.592
+      },
+      {
+        "start": 2.5,
+        "end": 3.0,
+        "rms": 0.13679,
+        "spectral_centroid_hz": 4040.7,
+        "arousal": 0.073,
+        "valence": 0.95
+      },
+      {
+        "start": 3.0,
+        "end": 3.5,
+        "rms": 0.24427,
+        "spectral_centroid_hz": 2141.9,
+        "arousal": 0.458,
+        "valence": 0.426
+      },
+      {
+        "start": 3.5,
+        "end": 4.0,
+        "rms": 0.23696,
+        "spectral_centroid_hz": 2247.7,
+        "arousal": 0.432,
+        "valence": 0.475
+      },
+      {
+        "start": 4.0,
+        "end": 4.5,
+        "rms": 0.25938,
+        "spectral_centroid_hz": 2752.1,
+        "arousal": 0.512,
+        "valence": 0.614
+      },
+      {
+        "start": 4.5,
+        "end": 5.0,
+        "rms": 0.26474,
+        "spectral_centroid_hz": 2181.7,
+        "arousal": 0.531,
+        "valence": 0.444
+      },
+      {
+        "start": 5.0,
+        "end": 5.5,
+        "rms": 0.2184,
+        "spectral_centroid_hz": 1645.1,
+        "arousal": 0.365,
+        "valence": 0.325
+      },
+      {
+        "start": 5.5,
+        "end": 6.0,
+        "rms": 0.19419,
+        "spectral_centroid_hz": 2428.1,
+        "arousal": 0.279,
+        "valence": 0.524
+      },
+      {
+        "start": 6.0,
+        "end": 6.5,
+        "rms": 0.19803,
+        "spectral_centroid_hz": 2490.1,
+        "arousal": 0.292,
+        "valence": 0.546
+      },
+      {
+        "start": 6.5,
+        "end": 7.0,
+        "rms": 0.23776,
+        "spectral_centroid_hz": 3719.4,
+        "arousal": 0.435,
+        "valence": 0.888
+      },
+      {
+        "start": 7.0,
+        "end": 7.5,
+        "rms": 0.25737,
+        "spectral_centroid_hz": 1497.6,
+        "arousal": 0.505,
+        "valence": 0.296
+      },
+      {
+        "start": 7.5,
+        "end": 8.0,
+        "rms": 0.19584,
+        "spectral_centroid_hz": 1862.7,
+        "arousal": 0.285,
+        "valence": 0.35
+      },
+      {
+        "start": 8.0,
+        "end": 8.5,
+        "rms": 0.18632,
+        "spectral_centroid_hz": 2339.4,
+        "arousal": 0.25,
+        "valence": 0.496
+      },
+      {
+        "start": 8.5,
+        "end": 9.0,
+        "rms": 0.24135,
+        "spectral_centroid_hz": 1361.3,
+        "arousal": 0.448,
+        "valence": 0.294
+      },
+      {
+        "start": 9.0,
+        "end": 9.5,
+        "rms": 0.16341,
+        "spectral_centroid_hz": 1701.1,
+        "arousal": 0.168,
+        "valence": 0.3
+      },
+      {
+        "start": 9.5,
+        "end": 10.0,
+        "rms": 0.16258,
+        "spectral_centroid_hz": 2656.5,
+        "arousal": 0.165,
+        "valence": 0.573
+      },
+      {
+        "start": 10.0,
+        "end": 10.5,
+        "rms": 0.19654,
+        "spectral_centroid_hz": 3637.0,
+        "arousal": 0.287,
+        "valence": 0.884
+      },
+      {
+        "start": 10.5,
+        "end": 11.0,
+        "rms": 0.13838,
+        "spectral_centroid_hz": 2497.7,
+        "arousal": 0.079,
+        "valence": 0.52
+      },
+      {
+        "start": 11.0,
+        "end": 11.5,
+        "rms": 0.24203,
+        "spectral_centroid_hz": 2284.5,
+        "arousal": 0.45,
+        "valence": 0.492
+      },
+      {
+        "start": 11.5,
+        "end": 12.0,
+        "rms": 0.19985,
+        "spectral_centroid_hz": 2480.8,
+        "arousal": 0.299,
+        "valence": 0.557
+      },
+      {
+        "start": 12.0,
+        "end": 12.5,
+        "rms": 0.21044,
+        "spectral_centroid_hz": 2484.9,
+        "arousal": 0.337,
+        "valence": 0.523
+      },
+      {
+        "start": 12.5,
+        "end": 13.0,
+        "rms": 0.15759,
+        "spectral_centroid_hz": 3015.3,
+        "arousal": 0.148,
+        "valence": 0.694
+      },
+      {
+        "start": 13.0,
+        "end": 13.5,
+        "rms": 0.27124,
+        "spectral_centroid_hz": 2570.8,
+        "arousal": 0.555,
+        "valence": 0.579
+      },
+      {
+        "start": 13.5,
+        "end": 14.0,
+        "rms": 0.28695,
+        "spectral_centroid_hz": 2358.7,
+        "arousal": 0.611,
+        "valence": 0.49
+      },
+      {
+        "start": 14.0,
+        "end": 14.5,
+        "rms": 0.25541,
+        "spectral_centroid_hz": 2473.5,
+        "arousal": 0.498,
+        "valence": 0.557
+      },
+      {
+        "start": 14.5,
+        "end": 15.0,
+        "rms": 0.28228,
+        "spectral_centroid_hz": 1703.4,
+        "arousal": 0.594,
+        "valence": 0.332
+      },
+      {
+        "start": 15.0,
+        "end": 15.5,
+        "rms": 0.27496,
+        "spectral_centroid_hz": 1904.8,
+        "arousal": 0.568,
+        "valence": 0.357
+      },
+      {
+        "start": 15.5,
+        "end": 16.0,
+        "rms": 0.225,
+        "spectral_centroid_hz": 2107.4,
+        "arousal": 0.389,
+        "valence": 0.449
+      },
+      {
+        "start": 16.0,
+        "end": 16.5,
+        "rms": 0.19676,
+        "spectral_centroid_hz": 2120.1,
+        "arousal": 0.288,
+        "valence": 0.443
+      },
+      {
+        "start": 16.5,
+        "end": 17.0,
+        "rms": 0.24945,
+        "spectral_centroid_hz": 2656.6,
+        "arousal": 0.477,
+        "valence": 0.589
+      },
+      {
+        "start": 17.0,
+        "end": 17.5,
+        "rms": 0.28639,
+        "spectral_centroid_hz": 1704.3,
+        "arousal": 0.609,
+        "valence": 0.315
+      },
+      {
+        "start": 17.5,
+        "end": 18.0,
+        "rms": 0.24086,
+        "spectral_centroid_hz": 3091.7,
+        "arousal": 0.446,
+        "valence": 0.686
+      },
+      {
+        "start": 18.0,
+        "end": 18.5,
+        "rms": 0.22974,
+        "spectral_centroid_hz": 2701.5,
+        "arousal": 0.406,
+        "valence": 0.617
+      },
+      {
+        "start": 18.5,
+        "end": 19.0,
+        "rms": 0.26001,
+        "spectral_centroid_hz": 1907.0,
+        "arousal": 0.514,
+        "valence": 0.39
+      },
+      {
+        "start": 19.0,
+        "end": 19.5,
+        "rms": 0.30268,
+        "spectral_centroid_hz": 2882.7,
+        "arousal": 0.667,
+        "valence": 0.642
+      },
+      {
+        "start": 19.5,
+        "end": 20.0,
+        "rms": 0.14797,
+        "spectral_centroid_hz": 3323.8,
+        "arousal": 0.113,
+        "valence": 0.779
+      },
+      {
+        "start": 20.0,
+        "end": 20.5,
+        "rms": 0.30323,
+        "spectral_centroid_hz": 2735.4,
+        "arousal": 0.669,
+        "valence": 0.599
+      },
+      {
+        "start": 20.5,
+        "end": 21.0,
+        "rms": 0.29911,
+        "spectral_centroid_hz": 1899.7,
+        "arousal": 0.654,
+        "valence": 0.361
+      },
+      {
+        "start": 21.0,
+        "end": 21.5,
+        "rms": 0.28209,
+        "spectral_centroid_hz": 3024.4,
+        "arousal": 0.593,
+        "valence": 0.708
+      },
+      {
+        "start": 21.5,
+        "end": 22.0,
+        "rms": 0.20865,
+        "spectral_centroid_hz": 1951.3,
+        "arousal": 0.33,
+        "valence": 0.405
+      },
+      {
+        "start": 22.0,
+        "end": 22.5,
+        "rms": 0.15995,
+        "spectral_centroid_hz": 2308.8,
+        "arousal": 0.156,
+        "valence": 0.506
+      },
+      {
+        "start": 22.5,
+        "end": 23.0,
+        "rms": 0.21966,
+        "spectral_centroid_hz": 1937.4,
+        "arousal": 0.37,
+        "valence": 0.365
+      },
+      {
+        "start": 23.0,
+        "end": 23.5,
+        "rms": 0.17192,
+        "spectral_centroid_hz": 2952.6,
+        "arousal": 0.199,
+        "valence": 0.696
+      },
+      {
+        "start": 23.5,
+        "end": 24.0,
+        "rms": 0.15775,
+        "spectral_centroid_hz": 2070.4,
+        "arousal": 0.148,
+        "valence": 0.444
+      },
+      {
+        "start": 24.0,
+        "end": 24.5,
+        "rms": 0.16542,
+        "spectral_centroid_hz": 4241.8,
+        "arousal": 0.176,
+        "valence": 0.95
+      },
+      {
+        "start": 24.5,
+        "end": 25.0,
+        "rms": 0.2337,
+        "spectral_centroid_hz": 1942.6,
+        "arousal": 0.42,
+        "valence": 0.37
+      },
+      {
+        "start": 25.0,
+        "end": 25.5,
+        "rms": 0.20383,
+        "spectral_centroid_hz": 1507.7,
+        "arousal": 0.313,
+        "valence": 0.325
+      },
+      {
+        "start": 25.5,
+        "end": 26.0,
+        "rms": 0.23169,
+        "spectral_centroid_hz": 2105.3,
+        "arousal": 0.413,
+        "valence": 0.41
+      },
+      {
+        "start": 26.0,
+        "end": 26.5,
+        "rms": 0.22742,
+        "spectral_centroid_hz": 1608.2,
+        "arousal": 0.398,
+        "valence": 0.303
+      },
+      {
+        "start": 26.5,
+        "end": 27.0,
+        "rms": 0.17945,
+        "spectral_centroid_hz": 1968.1,
+        "arousal": 0.226,
+        "valence": 0.41
+      },
+      {
+        "start": 27.0,
+        "end": 27.5,
+        "rms": 0.26854,
+        "spectral_centroid_hz": 2527.8,
+        "arousal": 0.545,
+        "valence": 0.556
+      },
+      {
+        "start": 27.5,
+        "end": 28.0,
+        "rms": 0.1866,
+        "spectral_centroid_hz": 3742.0,
+        "arousal": 0.251,
+        "valence": 0.823
+      },
+      {
+        "start": 28.0,
+        "end": 28.5,
+        "rms": 0.25477,
+        "spectral_centroid_hz": 3479.4,
+        "arousal": 0.496,
+        "valence": 0.836
+      },
+      {
+        "start": 28.5,
+        "end": 29.0,
+        "rms": 0.25085,
+        "spectral_centroid_hz": 3282.1,
+        "arousal": 0.482,
+        "valence": 0.757
+      },
+      {
+        "start": 29.0,
+        "end": 29.5,
+        "rms": 0.09458,
+        "spectral_centroid_hz": 4122.0,
+        "arousal": 0.0,
+        "valence": 0.919
+      },
+      {
+        "start": 29.5,
+        "end": 30.0,
+        "rms": 0.21991,
+        "spectral_centroid_hz": 2870.8,
+        "arousal": 0.371,
+        "valence": 0.659
+      },
+      {
+        "start": 30.0,
+        "end": 30.5,
+        "rms": 0.2324,
+        "spectral_centroid_hz": 3249.7,
+        "arousal": 0.415,
+        "valence": 0.751
+      },
+      {
+        "start": 30.5,
+        "end": 31.0,
+        "rms": 0.25966,
+        "spectral_centroid_hz": 2387.4,
+        "arousal": 0.513,
+        "valence": 0.507
+      },
+      {
+        "start": 31.0,
+        "end": 31.5,
+        "rms": 0.25719,
+        "spectral_centroid_hz": 2589.8,
+        "arousal": 0.504,
+        "valence": 0.576
+      },
+      {
+        "start": 31.5,
+        "end": 32.0,
+        "rms": 0.20844,
+        "spectral_centroid_hz": 2405.5,
+        "arousal": 0.33,
+        "valence": 0.523
+      },
+      {
+        "start": 32.0,
+        "end": 32.5,
+        "rms": 0.31993,
+        "spectral_centroid_hz": 2937.7,
+        "arousal": 0.729,
+        "valence": 0.688
+      },
+      {
+        "start": 32.5,
+        "end": 33.0,
+        "rms": 0.29276,
+        "spectral_centroid_hz": 3335.6,
+        "arousal": 0.632,
+        "valence": 0.783
+      },
+      {
+        "start": 33.0,
+        "end": 33.5,
+        "rms": 0.2282,
+        "spectral_centroid_hz": 2366.4,
+        "arousal": 0.4,
+        "valence": 0.511
+      },
+      {
+        "start": 33.5,
+        "end": 34.0,
+        "rms": 0.26378,
+        "spectral_centroid_hz": 1751.2,
+        "arousal": 0.528,
+        "valence": 0.322
+      },
+      {
+        "start": 34.0,
+        "end": 34.5,
+        "rms": 0.2283,
+        "spectral_centroid_hz": 2022.0,
+        "arousal": 0.401,
+        "valence": 0.418
+      },
+      {
+        "start": 34.5,
+        "end": 35.0,
+        "rms": 0.24597,
+        "spectral_centroid_hz": 4032.2,
+        "arousal": 0.464,
+        "valence": 0.929
+      },
+      {
+        "start": 35.0,
+        "end": 35.5,
+        "rms": 0.31658,
+        "spectral_centroid_hz": 3214.4,
+        "arousal": 0.717,
+        "valence": 0.752
+      },
+      {
+        "start": 35.5,
+        "end": 36.0,
+        "rms": 0.2444,
+        "spectral_centroid_hz": 2394.8,
+        "arousal": 0.458,
+        "valence": 0.53
+      },
+      {
+        "start": 36.0,
+        "end": 36.5,
+        "rms": 0.33887,
+        "spectral_centroid_hz": 1719.2,
+        "arousal": 0.75,
+        "valence": 0.32
+      },
+      {
+        "start": 36.5,
+        "end": 37.0,
+        "rms": 0.32842,
+        "spectral_centroid_hz": 2046.0,
+        "arousal": 0.75,
+        "valence": 0.428
+      },
+      {
+        "start": 37.0,
+        "end": 37.5,
+        "rms": 0.22226,
+        "spectral_centroid_hz": 3458.1,
+        "arousal": 0.379,
+        "valence": 0.816
+      },
+      {
+        "start": 37.5,
+        "end": 38.0,
+        "rms": 0.3321,
+        "spectral_centroid_hz": 2188.7,
+        "arousal": 0.75,
+        "valence": 0.443
+      },
+      {
+        "start": 38.0,
+        "end": 38.5,
+        "rms": 0.24638,
+        "spectral_centroid_hz": 2439.6,
+        "arousal": 0.466,
+        "valence": 0.545
+      },
+      {
+        "start": 38.5,
+        "end": 39.0,
+        "rms": 0.26019,
+        "spectral_centroid_hz": 3570.5,
+        "arousal": 0.515,
+        "valence": 0.859
+      },
+      {
+        "start": 39.0,
+        "end": 39.5,
+        "rms": 0.31488,
+        "spectral_centroid_hz": 2835.4,
+        "arousal": 0.711,
+        "valence": 0.614
+      },
+      {
+        "start": 39.5,
+        "end": 40.0,
+        "rms": 0.2491,
+        "spectral_centroid_hz": 2618.8,
+        "arousal": 0.475,
+        "valence": 0.6
+      },
+      {
+        "start": 40.0,
+        "end": 40.5,
+        "rms": 0.27236,
+        "spectral_centroid_hz": 2193.0,
+        "arousal": 0.559,
+        "valence": 0.48
+      },
+      {
+        "start": 40.5,
+        "end": 41.0,
+        "rms": 0.2188,
+        "spectral_centroid_hz": 4272.2,
+        "arousal": 0.367,
+        "valence": 0.95
+      },
+      {
+        "start": 41.0,
+        "end": 41.5,
+        "rms": 0.23329,
+        "spectral_centroid_hz": 3217.6,
+        "arousal": 0.419,
+        "valence": 0.741
+      },
+      {
+        "start": 41.5,
+        "end": 42.0,
+        "rms": 0.33012,
+        "spectral_centroid_hz": 1914.7,
+        "arousal": 0.75,
+        "valence": 0.357
+      },
+      {
+        "start": 42.0,
+        "end": 42.5,
+        "rms": 0.19251,
+        "spectral_centroid_hz": 2969.2,
+        "arousal": 0.273,
+        "valence": 0.659
+      },
+      {
+        "start": 42.5,
+        "end": 43.0,
+        "rms": 0.1986,
+        "spectral_centroid_hz": 3705.7,
+        "arousal": 0.294,
+        "valence": 0.864
+      },
+      {
+        "start": 43.0,
+        "end": 43.5,
+        "rms": 0.26415,
+        "spectral_centroid_hz": 3061.4,
+        "arousal": 0.529,
+        "valence": 0.716
+      },
+      {
+        "start": 43.5,
+        "end": 44.0,
+        "rms": 0.24149,
+        "spectral_centroid_hz": 2748.2,
+        "arousal": 0.448,
+        "valence": 0.632
+      },
+      {
+        "start": 44.0,
+        "end": 44.5,
+        "rms": 0.3056,
+        "spectral_centroid_hz": 1713.8,
+        "arousal": 0.678,
+        "valence": 0.309
+      },
+      {
+        "start": 44.5,
+        "end": 45.0,
+        "rms": 0.25501,
+        "spectral_centroid_hz": 2491.1,
+        "arousal": 0.496,
+        "valence": 0.539
+      },
+      {
+        "start": 45.0,
+        "end": 45.5,
+        "rms": 0.23761,
+        "spectral_centroid_hz": 2628.0,
+        "arousal": 0.434,
+        "valence": 0.591
+      },
+      {
+        "start": 45.5,
+        "end": 46.0,
+        "rms": 0.29721,
+        "spectral_centroid_hz": 2249.1,
+        "arousal": 0.648,
+        "valence": 0.483
+      },
+      {
+        "start": 46.0,
+        "end": 46.5,
+        "rms": 0.27446,
+        "spectral_centroid_hz": 2144.9,
+        "arousal": 0.566,
+        "valence": 0.444
+      },
+      {
+        "start": 46.5,
+        "end": 47.0,
+        "rms": 0.2895,
+        "spectral_centroid_hz": 3064.9,
+        "arousal": 0.62,
+        "valence": 0.712
+      },
+      {
+        "start": 47.0,
+        "end": 47.5,
+        "rms": 0.34578,
+        "spectral_centroid_hz": 1807.1,
+        "arousal": 0.75,
+        "valence": 0.325
+      },
+      {
+        "start": 47.5,
+        "end": 48.0,
+        "rms": 0.19898,
+        "spectral_centroid_hz": 2785.6,
+        "arousal": 0.296,
+        "valence": 0.644
+      },
+      {
+        "start": 48.0,
+        "end": 48.5,
+        "rms": 0.2827,
+        "spectral_centroid_hz": 3605.8,
+        "arousal": 0.596,
+        "valence": 0.858
+      },
+      {
+        "start": 48.5,
+        "end": 49.0,
+        "rms": 0.30741,
+        "spectral_centroid_hz": 3118.2,
+        "arousal": 0.684,
+        "valence": 0.709
+      },
+      {
+        "start": 49.0,
+        "end": 49.5,
+        "rms": 0.27106,
+        "spectral_centroid_hz": 3171.0,
+        "arousal": 0.554,
+        "valence": 0.753
+      },
+      {
+        "start": 49.5,
+        "end": 50.0,
+        "rms": 0.33457,
+        "spectral_centroid_hz": 1811.5,
+        "arousal": 0.75,
+        "valence": 0.339
+      },
+      {
+        "start": 50.0,
+        "end": 50.5,
+        "rms": 0.28228,
+        "spectral_centroid_hz": 2640.5,
+        "arousal": 0.594,
+        "valence": 0.591
+      },
+      {
+        "start": 50.5,
+        "end": 51.0,
+        "rms": 0.16612,
+        "spectral_centroid_hz": 4148.6,
+        "arousal": 0.178,
+        "valence": 0.95
+      },
+      {
+        "start": 51.0,
+        "end": 51.5,
+        "rms": 0.31604,
+        "spectral_centroid_hz": 2753.1,
+        "arousal": 0.715,
+        "valence": 0.61
+      },
+      {
+        "start": 51.5,
+        "end": 52.0,
+        "rms": 0.23148,
+        "spectral_centroid_hz": 2990.4,
+        "arousal": 0.412,
+        "valence": 0.668
+      },
+      {
+        "start": 52.0,
+        "end": 52.5,
+        "rms": 0.32564,
+        "spectral_centroid_hz": 1844.7,
+        "arousal": 0.75,
+        "valence": 0.343
+      },
+      {
+        "start": 52.5,
+        "end": 53.0,
+        "rms": 0.18029,
+        "spectral_centroid_hz": 4473.4,
+        "arousal": 0.229,
+        "valence": 0.95
+      },
+      {
+        "start": 53.0,
+        "end": 53.5,
+        "rms": 0.24462,
+        "spectral_centroid_hz": 3483.2,
+        "arousal": 0.459,
+        "valence": 0.834
+      },
+      {
+        "start": 53.5,
+        "end": 54.0,
+        "rms": 0.28107,
+        "spectral_centroid_hz": 3306.6,
+        "arousal": 0.59,
+        "valence": 0.782
+      },
+      {
+        "start": 54.0,
+        "end": 54.5,
+        "rms": 0.21762,
+        "spectral_centroid_hz": 2842.3,
+        "arousal": 0.363,
+        "valence": 0.667
+      },
+      {
+        "start": 54.5,
+        "end": 55.0,
+        "rms": 0.22907,
+        "spectral_centroid_hz": 2341.0,
+        "arousal": 0.404,
+        "valence": 0.49
+      },
+      {
+        "start": 55.0,
+        "end": 55.5,
+        "rms": 0.11747,
+        "spectral_centroid_hz": 2715.2,
+        "arousal": 0.004,
+        "valence": 0.595
+      },
+      {
+        "start": 55.5,
+        "end": 56.0,
+        "rms": 0.13445,
+        "spectral_centroid_hz": 3818.1,
+        "arousal": 0.065,
+        "valence": 0.907
+      },
+      {
+        "start": 56.0,
+        "end": 56.5,
+        "rms": 0.16997,
+        "spectral_centroid_hz": 1739.3,
+        "arousal": 0.192,
+        "valence": 0.315
+      },
+      {
+        "start": 56.5,
+        "end": 57.0,
+        "rms": 0.20811,
+        "spectral_centroid_hz": 3658.7,
+        "arousal": 0.328,
+        "valence": 0.854
+      },
+      {
+        "start": 57.0,
+        "end": 57.5,
+        "rms": 0.18821,
+        "spectral_centroid_hz": 2135.9,
+        "arousal": 0.257,
+        "valence": 0.452
+      },
+      {
+        "start": 57.5,
+        "end": 58.0,
+        "rms": 0.18451,
+        "spectral_centroid_hz": 3125.0,
+        "arousal": 0.244,
+        "valence": 0.703
+      },
+      {
+        "start": 58.0,
+        "end": 58.5,
+        "rms": 0.09625,
+        "spectral_centroid_hz": 2116.4,
+        "arousal": 0.0,
+        "valence": 0.437
+      },
+      {
+        "start": 58.5,
+        "end": 59.0,
+        "rms": 0.01264,
+        "spectral_centroid_hz": 4006.5,
+        "arousal": 0.0,
+        "valence": 0.918
+      },
+      {
+        "start": 59.0,
+        "end": 59.5,
+        "rms": 0.02184,
+        "spectral_centroid_hz": 2098.3,
+        "arousal": 0.0,
+        "valence": 0.405
+      },
+      {
+        "start": 59.5,
+        "end": 59.88,
+        "rms": 0.00699,
+        "spectral_centroid_hz": 2148.5,
+        "arousal": 0.0,
+        "valence": 0.45
+      }
+    ],
+    "sections": [
+      {
+        "index": 1,
+        "start": 0.0,
+        "end": 11.98,
+        "section": "intro_verse",
+        "arousal": 0.32,
+        "valence": 0.519,
+        "lyrics": [
+          "我听见你说",
+          "你们的寨子姑娘多",
+          "我骑着摩托来到寨子脚",
+          "你去小卖部给我买了一包红河",
+          "我们现在就出发"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 11.98,
+        "end": 23.95,
+        "section": "verse",
+        "arousal": 0.431,
+        "valence": 0.512,
+        "lyrics": [
+          "我们现在就出发",
+          "跟我去偷西瓜",
+          "我们被大爹发现了",
+          "一晃眼过了六年",
+          "你回来跟我讲普通话",
+          "我不会再帮你卷裤脚"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 23.95,
+        "end": 35.93,
+        "section": "verse",
+        "arousal": 0.424,
+        "valence": 0.581,
+        "lyrics": [
+          "我不会再帮你卷裤脚",
+          "我们的爱情就像一个急刹",
+          "你真的不牵挂",
+          "还坐上了他的宝马",
+          "哦翠花",
+          "面对我不敢回答"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 35.93,
+        "end": 47.91,
+        "section": "climax",
+        "arousal": 0.538,
+        "valence": 0.568,
+        "lyrics": [
+          "跪下问你为啥",
+          "我受不了一个人的对话",
+          "哦翠花",
+          "我的姑娘",
+          "翠花",
+          "在哪儿"
+        ]
+      },
+      {
+        "index": 5,
+        "start": 47.91,
+        "end": 59.88,
+        "section": "outro",
+        "arousal": 0.349,
+        "valence": 0.598,
+        "lyrics": [
+          "翠花",
+          "我受不了一个人的对话",
+          "你轻轻地来",
+          "正如你轻轻地走"
+        ]
+      }
+    ]
+  },
+  "video_visual_mood": null,
+  "sections": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 11.98,
+      "section": "intro_verse",
+      "arousal": 0.32,
+      "valence": 0.519,
+      "lyrics": [
+        "我听见你说",
+        "你们的寨子姑娘多",
+        "我骑着摩托来到寨子脚",
+        "你去小卖部给我买了一包红河",
+        "我们现在就出发"
+      ]
+    },
+    {
+      "index": 2,
+      "start": 11.98,
+      "end": 23.95,
+      "section": "verse",
+      "arousal": 0.431,
+      "valence": 0.512,
+      "lyrics": [
+        "我们现在就出发",
+        "跟我去偷西瓜",
+        "我们被大爹发现了",
+        "一晃眼过了六年",
+        "你回来跟我讲普通话",
+        "我不会再帮你卷裤脚"
+      ]
+    },
+    {
+      "index": 3,
+      "start": 23.95,
+      "end": 35.93,
+      "section": "verse",
+      "arousal": 0.424,
+      "valence": 0.581,
+      "lyrics": [
+        "我不会再帮你卷裤脚",
+        "我们的爱情就像一个急刹",
+        "你真的不牵挂",
+        "还坐上了他的宝马",
+        "哦翠花",
+        "面对我不敢回答"
+      ]
+    },
+    {
+      "index": 4,
+      "start": 35.93,
+      "end": 47.91,
+      "section": "climax",
+      "arousal": 0.538,
+      "valence": 0.568,
+      "lyrics": [
+        "跪下问你为啥",
+        "我受不了一个人的对话",
+        "哦翠花",
+        "我的姑娘",
+        "翠花",
+        "在哪儿"
+      ]
+    },
+    {
+      "index": 5,
+      "start": 47.91,
+      "end": 59.88,
+      "section": "outro",
+      "arousal": 0.349,
+      "valence": 0.598,
+      "lyrics": [
+        "翠花",
+        "我受不了一个人的对话",
+        "你轻轻地来",
+        "正如你轻轻地走"
+      ]
+    }
+  ],
+  "lyrics": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 1.49,
+      "text": "我听见你说",
+      "text_valence": 0.5,
+      "text_arousal": 0.44,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 2,
+      "start": 1.54,
+      "end": 3.73,
+      "text": "你们的寨子姑娘多",
+      "text_valence": 0.5,
+      "text_arousal": 0.44,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 3,
+      "start": 3.78,
+      "end": 6.47,
+      "text": "我骑着摩托来到寨子脚",
+      "text_valence": 0.5,
+      "text_arousal": 0.36,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 4,
+      "start": 6.52,
+      "end": 10.2,
+      "text": "你去小卖部给我买了一包红河",
+      "text_valence": 0.5,
+      "text_arousal": 0.36,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 5,
+      "start": 10.25,
+      "end": 12.57,
+      "text": "我们现在就出发",
+      "text_valence": 0.5,
+      "text_arousal": 0.44,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 6,
+      "start": 12.62,
+      "end": 15.05,
+      "text": "跟我去偷西瓜",
+      "text_valence": 0.5,
+      "text_arousal": 0.44,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 7,
+      "start": 15.1,
+      "end": 17.7,
+      "text": "我们被大爹发现了",
+      "text_valence": 0.5,
+      "text_arousal": 0.44,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 8,
+      "start": 17.75,
+      "end": 20.12,
+      "text": "一晃眼过了六年",
+      "text_valence": 0.5,
+      "text_arousal": 0.44,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 9,
+      "start": 20.17,
+      "end": 22.42,
+      "text": "你回来跟我讲普通话",
+      "text_valence": 0.5,
+      "text_arousal": 0.36,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 10,
+      "start": 22.47,
+      "end": 25.78,
+      "text": "我不会再帮你卷裤脚",
+      "text_valence": 0.5,
+      "text_arousal": 0.36,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 11,
+      "start": 25.83,
+      "end": 29.35,
+      "text": "我们的爱情就像一个急刹",
+      "text_valence": 0.64,
+      "text_arousal": 0.36,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 12,
+      "start": 29.4,
+      "end": 30.7,
+      "text": "你真的不牵挂",
+      "text_valence": 0.5,
+      "text_arousal": 0.44,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 13,
+      "start": 30.75,
+      "end": 32.07,
+      "text": "还坐上了他的宝马",
+      "text_valence": 0.5,
+      "text_arousal": 0.44,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 14,
+      "start": 32.12,
+      "end": 33.27,
+      "text": "哦翠花",
+      "text_valence": 0.64,
+      "text_arousal": 0.44,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 15,
+      "start": 33.32,
+      "end": 35.89,
+      "text": "面对我不敢回答",
+      "text_valence": 0.5,
+      "text_arousal": 0.44,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 16,
+      "start": 35.94,
+      "end": 38.3,
+      "text": "跪下问你为啥",
+      "text_valence": 0.5,
+      "text_arousal": 0.44,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 17,
+      "start": 38.35,
+      "end": 42.43,
+      "text": "我受不了一个人的对话",
+      "text_valence": 0.5,
+      "text_arousal": 0.36,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 18,
+      "start": 42.48,
+      "end": 43.83,
+      "text": "哦翠花",
+      "text_valence": 0.64,
+      "text_arousal": 0.44,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 19,
+      "start": 43.88,
+      "end": 45.22,
+      "text": "我的姑娘",
+      "text_valence": 0.5,
+      "text_arousal": 0.44,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 20,
+      "start": 45.27,
+      "end": 46.57,
+      "text": "翠花",
+      "text_valence": 0.64,
+      "text_arousal": 0.44,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 21,
+      "start": 46.62,
+      "end": 47.91,
+      "text": "在哪儿",
+      "text_valence": 0.5,
+      "text_arousal": 0.44,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 22,
+      "start": 47.96,
+      "end": 48.99,
+      "text": "翠花",
+      "text_valence": 0.64,
+      "text_arousal": 0.44,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 23,
+      "start": 49.04,
+      "end": 53.29,
+      "text": "我受不了一个人的对话",
+      "text_valence": 0.5,
+      "text_arousal": 0.36,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 24,
+      "start": 53.34,
+      "end": 55.86,
+      "text": "你轻轻地来",
+      "text_valence": 0.5,
+      "text_arousal": 0.44,
+      "timed_source": "lrc"
+    },
+    {
+      "index": 25,
+      "start": 55.91,
+      "end": 59.83,
+      "text": "正如你轻轻地走",
+      "text_valence": 0.5,
+      "text_arousal": 0.44,
+      "timed_source": "lrc"
+    }
+  ]
+}

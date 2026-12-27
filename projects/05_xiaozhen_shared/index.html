@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小镇姑娘 · 四版对照</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#141513;color:#f4f1e6;font:15px/1.5 system-ui,"PingFang SC",sans-serif}
+main{width:min(1160px,94vw,calc((100svh - 236px)*1.7778));min-width:min(94vw,700px);margin:2vh auto 16px}
+header,nav,footer,.marks{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+h1{margin:0;font:600 29px/1.6 "Songti SC",serif;letter-spacing:.08em}
+small,footer,span{color:#b7b6ac;font-size:13px}
+nav{margin:10px 0 14px}
+button,a{font:inherit;cursor:pointer;text-decoration:none;color:inherit}
+button{border:1px solid #42443e;border-radius:7px;padding:7px 14px;background:#22241f}
+button:hover,a:hover{color:#ffc488}
+button[aria-pressed=true]{background:#f8c88f;color:#302719;border-color:transparent}
+b{font:12px monospace;margin-right:9px;opacity:.7}
+video{display:block;width:100%;aspect-ratio:16/9;background:#090909;border-radius:4px}
+.marks{justify-content:space-between;margin:12px 0 8px;gap:4px}
+.marks button{border:none;background:none;padding:4px;font-size:14px}
+.marks b{color:#f8c88f;opacity:1}
+footer{border-top:1px solid #34362e;padding:12px 0 0}
+a{color:#f8c88f;margin-left:14px}
+@media(max-width:720px){nav button{padding:6px;font-size:14px}nav b{display:none}nav{gap:4px}h1{font-size:24px}.marks{display:grid;grid-template-columns:repeat(3,1fr)}.marks button{font-size:12px}b{margin-right:4px}a{margin:0 10px 0 0}footer{font-size:12px}}
+</style>
+<main>
+<header><h1>小镇姑娘</h1><small>31 秒片段　/　24 FPS　/　原声</small></header>
+<nav aria-label="切换版本"></nav>
+<video controls playsinline preload="auto" poster="preview.jpg" aria-label="小镇姑娘 MV"></video>
+<div class="marks" aria-label="跳转到镜头"></div>
+<footer><span id="desc"></span><div><a id="master">打开成片 ↗</a><a id="story">分镜 ↗</a><a href="05_xiaozhen_guniang.srt" download>字幕 ↓</a></div></footer>
+</main>
+<script>
+const tracks=[
+ ['四屏对照','four-styles','按 0–4 键原位切换。左上为一笔成画，右上为水墨，左下为纸字，右下为像素。'],
+ ['一笔成画','single-line-mv','一根线的距离　·　从屋檐起笔，沿着列车一路画到远方。'],
+ ['水墨长卷','ink-scroll-mv','窗里窗外　·　从红围巾到纸船，跟着一抹朱色走过江南。'],
+ ['纸字拼贴','paper-type-mv','邮戳里的两座城　·　车票、剪报与两张邮票，拼起一场告别。'],
+ ['像素旅程','pixel-journey-mv','两座城，一颗星　·　蓝围巾、车窗和月光里的两座城。']
+]
+const $=s=>document.querySelector(s), video=$('video'),nav=$('nav')
+let active=-1, targetTime=0, playing=false, loading=false
+function select(index){
+ if(active===index)return
+ if(active!==-1&&!loading){targetTime=video.ended?0:video.currentTime;playing=!video.paused&&!video.ended}
+ active=index
+ loading=true
+ const [,slug,description]=tracks[index]
+ const id='05_xiaozhen_guniang__'+slug
+ Array.from(nav.children).forEach((node,i)=>node.setAttribute('aria-pressed',i===index))
+ $('#desc').textContent=description
+ $('#story').hidden=!index
+ $('#story').href='../'+id+'/STORYBOARD.md'
+ if(index)video.removeAttribute('poster')
+ video.onloadedmetadata=()=>{
+   video.currentTime=targetTime
+   loading=false
+   if(playing)video.play().catch(()=>{})
+ }
+ video.src=$('#master').href='../../assets/examples/'+id+'.mp4'
+}
+tracks.forEach(([name],i)=>{
+ const button=document.createElement('button')
+ button.innerHTML='<b>'+i+'</b>'+name
+ button.onclick=()=>select(i)
+ nav.append(button)
+})
+for(const [time,title] of [[0,'开场'],[4.55,'站台'],[11.48,'车窗'],[17.57,'城市'],[23.15,'祝愿'],[30.08,'尾声']]){
+ const button=document.createElement('button')
+ button.innerHTML='<b>00:'+String(Math.round(time)).padStart(2,'0')+'</b>'+title
+ button.onclick=()=>{targetTime=time;if(!loading)video.currentTime=time}
+ $('.marks').append(button)
+}
+document.addEventListener('keydown',event=>{
+ if(!event.metaKey&&!event.altKey&&!event.ctrlKey&&/^[0-4]$/.test(event.key))select(+event.key)
+})
+select(0)
+</script>
+</html>

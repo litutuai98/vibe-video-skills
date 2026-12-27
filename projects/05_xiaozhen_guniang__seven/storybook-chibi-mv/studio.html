@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>storybook-chibi-mv Studio</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1280px; height: 720px; overflow: hidden; background: #1a1a22; }
+  canvas { display: block; width: 1280px; height: 720px; }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1280" height="720"></canvas>
+<!-- Core zero-dependency Canvas 2D cut-paper engine -->
+<script src="./src/characters.js"></script>
+<script src="./src/motion_fx.js"></script>
+<script src="./src/bilingual_climax.js"></script>
+<script src="./src/timeline.js"></script>
+<!-- Shared asset bible & verified lyrics (Phase 2 Showrunner) -->
+<script src="./src/shared_world.js"></script>
+<script src="./src/lyrics.js"></script>
+<!-- Modular parallel scene units (Phase 3 Act Animators; timeline.js auto-sorts shots) -->
+<script src="./src/scenes/act1.js"></script>
+<script src="./src/scenes/act2.js"></script>
+<script src="./src/scenes/act3.js"></script>
+<script src="./src/scenes/act4.js"></script>
+<script>
+  window.__STUDIO_READY__ = true;
+  if (location.protocol === "file:") {
+    document.body.style="width:100%;height:100%;display:flex;flex-direction:column;gap:12px;justify-content:center;align-items:center;";
+    document.documentElement.style="width:100%;height:100%;";
+    document.getElementById("stage").style="width:min(100vw,calc((100vh - 80px)*16/9));height:auto;";
+    const a=document.createElement("audio");
+    a.src="../../../assets/audio/05_xiaozhen_guniang.mp3";
+    a.controls=true;
+    a.style="width:min(86%,920px);";
+    document.body.append(a);
+    const refresh=()=>window.renderFrame(Math.min(a.currentTime,31.08));
+    function update(){refresh(); if(!a.paused)requestAnimationFrame(update)}
+    a.onplay=update;
+    a.onseeked=refresh;
+    a.onloadedmetadata=refresh;
+    refresh();
+  } else if (typeof window.renderFrame === 'function') window.renderFrame(3.8);
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "frames": 746,
+  "audio_correlation": [
+    0.999052,
+    0.999532,
+    0.998888
+  ],
+  "source_s": 31.083990929705216,
+  "output_s": 31.091519274376417,
+  "empty_frames": 0,
+  "same_adjacent_frames": 0
+}

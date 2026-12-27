@@ -1,0 +1,10 @@
+{
+  "name": "clawd-watercolor-mv-project",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Local working project for clawd-watercolor-mv (p5.js + p5.brush hand-painted engine)",
+  "dependencies": {
+    "p5": "^2.3.3",
+    "p5.brush": "^2.2.3"
+  }
+}

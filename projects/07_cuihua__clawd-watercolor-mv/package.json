@@ -1,0 +1,14 @@
+{
+  "name": "cuihua-watercolor-mv",
+  "version": "2.0.0",
+  "private": true,
+  "description": "翠花 · 画不完的山路 | original watercolor MV",
+  "dependencies": {
+    "p5": "2.4.0",
+    "p5.brush": "2.2.3"
+  },
+  "scripts": {
+    "render": "bash render.sh",
+    "qa": "bash qa.sh"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "像素旅程 · Pixel Journey"
+  short_description: "制作复古像素场景、横向卷轴与逐词字幕 MV，适合旅途和冒险"
+  default_prompt: "$pixel-journey-mv 用黄昏码头的追信故事做像素 MV，给同一句话安排两种景别，按我提供的词时码高亮。"

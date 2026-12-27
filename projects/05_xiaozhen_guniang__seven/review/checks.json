@@ -1,0 +1,159 @@
+{
+  "source_s": 31.083990929705216,
+  "files": [
+    {
+      "title": "Clawd 水彩",
+      "skill": "clawd-watercolor-mv",
+      "base": "01-clawd-watercolor-mv",
+      "resolution": "1920×1080",
+      "fps": 24.0,
+      "frames": 746,
+      "video_s": 31.083333,
+      "audio_s": 31.083991,
+      "audio_correlation": [
+        0.997822,
+        0.999676,
+        0.999475,
+        0.99945,
+        0.999468,
+        0.998638,
+        0.998166
+      ],
+      "longest_near_static_s": 0.0,
+      "flat_frames": [],
+      "sha256": "7911839f344cf26f5bac9ee7e327d30a38622f9c0ab1fd8d760cf16138acf190"
+    },
+    {
+      "title": "剪纸绘本",
+      "skill": "storybook-chibi-mv",
+      "base": "02-storybook-chibi-mv",
+      "resolution": "1280×720",
+      "fps": 24.0,
+      "frames": 746,
+      "video_s": 31.083333,
+      "audio_s": 31.083991,
+      "audio_correlation": [
+        0.997822,
+        0.999676,
+        0.999475,
+        0.99945,
+        0.999468,
+        0.998638,
+        0.998166
+      ],
+      "longest_near_static_s": 0.0,
+      "flat_frames": [],
+      "sha256": "b920c83046a23635ae04c15fcda03308b8836fefafc19c75b2fe753e0c588dbb"
+    },
+    {
+      "title": "像素桌面",
+      "skill": "desktop-os-mv",
+      "base": "03-desktop-os-mv",
+      "resolution": "1280×720",
+      "fps": 24.0,
+      "frames": 746,
+      "video_s": 31.083333,
+      "audio_s": 31.083991,
+      "audio_correlation": [
+        0.997822,
+        0.999676,
+        0.999475,
+        0.99945,
+        0.999468,
+        0.998638,
+        0.998166
+      ],
+      "longest_near_static_s": 0.042,
+      "flat_frames": [],
+      "sha256": "65ffb4d9583f41eb1a63200fae02f15bc00fe22d9e92025597d98227e6b764d1"
+    },
+    {
+      "title": "像素旅程",
+      "skill": "pixel-journey-mv",
+      "base": "04-pixel-journey-mv",
+      "resolution": "1280×720",
+      "fps": 24.0,
+      "frames": 746,
+      "video_s": 31.083333,
+      "audio_s": 31.083991,
+      "audio_correlation": [
+        0.997822,
+        0.999676,
+        0.999475,
+        0.99945,
+        0.999468,
+        0.998638,
+        0.998166
+      ],
+      "longest_near_static_s": 0.042,
+      "flat_frames": [],
+      "sha256": "cc017b788b99b88eda913db14139f054d1824c2f1654c515a3e3edf36a9f348d"
+    },
+    {
+      "title": "纸字拼贴",
+      "skill": "paper-type-mv",
+      "base": "05-paper-type-mv",
+      "resolution": "1280×720",
+      "fps": 24.0,
+      "frames": 746,
+      "video_s": 31.083333,
+      "audio_s": 31.083991,
+      "audio_correlation": [
+        0.997822,
+        0.999676,
+        0.999475,
+        0.99945,
+        0.999468,
+        0.998638,
+        0.998166
+      ],
+      "longest_near_static_s": 0.0,
+      "flat_frames": [],
+      "sha256": "e03b234b47a4d093f850be99c26789948e40abcce40e07b6d27aedb4f69210d7"
+    },
+    {
+      "title": "水墨长卷",
+      "skill": "ink-scroll-mv",
+      "base": "06-ink-scroll-mv",
+      "resolution": "1280×720",
+      "fps": 24.0,
+      "frames": 746,
+      "video_s": 31.083333,
+      "audio_s": 31.083991,
+      "audio_correlation": [
+        0.997822,
+        0.999676,
+        0.999475,
+        0.99945,
+        0.999468,
+        0.998638,
+        0.998166
+      ],
+      "longest_near_static_s": 0.0,
+      "flat_frames": [],
+      "sha256": "fef818038662c417ee4415dbd8b042fc6891599e0217921e24ccbc7cd2def070"
+    },
+    {
+      "title": "一笔成画",
+      "skill": "single-line-mv",
+      "base": "07-single-line-mv",
+      "resolution": "1280×720",
+      "fps": 24.0,
+      "frames": 746,
+      "video_s": 31.083333,
+      "audio_s": 31.083991,
+      "audio_correlation": [
+        0.997822,
+        0.999676,
+        0.999475,
+        0.99945,
+        0.999468,
+        0.998638,
+        0.998166
+      ],
+      "longest_near_static_s": 0.542,
+      "flat_frames": [],
+      "sha256": "51cb3d5f94b1aadc354fd6039bb9d44a7eb9e7c70d6eda88b526bae88e6ca8ea"
+    }
+  ]
+}

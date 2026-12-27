@@ -1,0 +1,19 @@
+{
+  "resolution": "1280\u00d7720",
+  "fps": 24.0,
+  "frames": 746,
+  "video_s": 31.083333,
+  "audio_s": 31.083991,
+  "audio_correlation": [
+    0.997822,
+    0.999676,
+    0.999475,
+    0.99945,
+    0.999468,
+    0.998638,
+    0.998166
+  ],
+  "longest_near_static_s": 0.042,
+  "flat_frames": [],
+  "sha256": "cc017b788b99b88eda913db14139f054d1824c2f1654c515a3e3edf36a9f348d"
+}
