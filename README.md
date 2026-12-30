@@ -1,8 +1,8 @@
 <div align="center">
 
-# vibe-video-skills
+# Vibe Video Skills · AI Music Video Generator
 
-**Seven code-driven animation styles for Codex and Claude Code. Start with a song — get a storyboard, an editable JavaScript project, and a rendered MP4.**
+**Turn a song into an animated music video with Codex or Claude Code. Choose from seven styles and get a storyboard, an editable JavaScript animation project, and a locally rendered MP4.**
 
 [English](README.md) | [简体中文](README_zh.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [Español](README_es.md)
 

@@ -1,8 +1,8 @@
 <div align="center">
 
-# vibe-video-skills
+# Vibe Video Skills · AI ミュージックビデオ生成ツール
 
-**Codex や Claude Code 向けの 7 つのコード駆動 MV スタイル。1 曲選ぶだけで、絵コンテ・編集可能な JavaScript プロジェクト・MP4 が手に入ります。**
+**Codex や Claude Code で楽曲からアニメーション MV を制作できます。7 種類の画風から 1 つ選ぶと、絵コンテと編集可能な JavaScript アニメーションが生成され、ローカルで MP4 に書き出せます。**
 
 [English](README.md) | [简体中文](README_zh.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [Español](README_es.md)
 

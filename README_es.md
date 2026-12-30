@@ -1,8 +1,8 @@
 <div align="center">
 
-# vibe-video-skills
+# Vibe Video Skills · Generador de vídeos musicales con IA
 
-**Siete estilos de animación por código para Codex y Claude Code. Parte de una canción y obtén un guion gráfico, un proyecto editable en JavaScript y un MP4.**
+**Convierte una canción en un vídeo musical animado con Codex o Claude Code. Elige uno de los siete estilos para generar un guion gráfico, un proyecto de animación editable en JavaScript y un MP4 renderizado en tu equipo.**
 
 [English](README.md) | [简体中文](README_zh.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [Español](README_es.md)
 

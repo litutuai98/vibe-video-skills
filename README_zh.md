@@ -1,8 +1,8 @@
 <div align="center">
 
-# vibe-video-skills
+# Vibe Video Skills · AI 音乐视频生成器
 
-**面向 Codex 和 Claude Code 的七种代码驱动 MV 画风。选一首歌和一种画风，直接得到分镜、可编辑的 JavaScript 动画工程与 MP4。**
+**用 Codex 或 Claude Code 把一首歌做成动画 MV。从七种画风中选一种，生成分镜和可编辑的 JavaScript 动画工程，在本地渲染出 MP4。**
 
 [English](README.md) | [简体中文](README_zh.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [Español](README_es.md)
 

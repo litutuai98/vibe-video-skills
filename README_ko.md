@@ -1,8 +1,8 @@
 <div align="center">
 
-# vibe-video-skills
+# Vibe Video Skills · AI 뮤직비디오 생성기
 
-**Codex와 Claude Code를 위한 일곱 가지 코드 기반 MV 스타일. 곡 하나만 고르면 스토리보드, 편집 가능한 JavaScript 프로젝트, MP4를 얻을 수 있습니다.**
+**Codex 또는 Claude Code로 노래 한 곡을 애니메이션 뮤직비디오로 만들어 보세요. 일곱 가지 스타일 중 하나를 선택하면 스토리보드와 편집 가능한 JavaScript 애니메이션 프로젝트가 생성되고, 로컬에서 MP4로 렌더링됩니다.**
 
 [English](README.md) | [简体中文](README_zh.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [Español](README_es.md)
 
